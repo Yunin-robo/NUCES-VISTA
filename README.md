@@ -2,7 +2,7 @@
 
 > **Discover. Participate. Belong.**
 
-NUCES Vista is a responsive, multi-page campus portal for **FAST-NUCES (Islamabad)**. It brings upcoming events, student societies, department news, and useful resources into one place, and gives students a simple way to propose new events to the Event Department.
+NUCES Vista is a responsive, multi-page campus portal for **University**. It brings upcoming events, student societies, department news, and useful resources into one place, and gives students a simple way to propose new events to the Event Department.
 
 Built as the **CL-1000 IICT Project — Fall 2026**.
 
@@ -117,7 +117,6 @@ NUCES-VISTA/
 ## Credits
 
 - Developed by **[Yunin-robo](https://github.com/Yunin-robo)** *Fasih Ur Rehman, Muhammad Ahmad*
-- Course: **CL-1000 — IICT**, FAST National University of Computer & Emerging Sciences, Fall 2026
 - Built with [Bootstrap](https://getbootstrap.com/), [Bootstrap Icons](https://icons.getbootstrap.com/), and [Google Fonts](https://fonts.google.com/)
 
 ---
