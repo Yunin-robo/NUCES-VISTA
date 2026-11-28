@@ -3,7 +3,7 @@
 > **Discover. Participate. Belong.**
 
 NUCES Vista is a responsive, multi-page campus portal for **University**. It brings upcoming events, student societies, department news, and useful resources into one place, and gives students a simple way to propose new events to the Event Department.
-Visit the website here: [NUCES-VISTA](https://yunin-robo.github.io/NUCES-VISTA.github.io/)
+Visit the website here: [NUCES-VISTA]([https://yunin-robo.github.io/NUCES-VISTA.github.io/](https://yunin-robo.github.io/NUCES-VISTA/))
 
 Built as the **CL-1000 IICT Project — Fall 2026**.
 
