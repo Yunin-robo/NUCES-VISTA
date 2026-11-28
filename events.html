@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upcoming Events - NUCES Vista</title>
+<link rel="icon" type="image/jpg" href="images/logo.jpg">
+  <meta name="description" content="Discover and filter upcoming events at FAST-NUCES across academic, cultural, sports, and career categories.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Nav Bar -->
+  <header>
+    <nav class="navbar navbar-expand-lg custom-navbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logo.jpg" alt="NUCES Vista Logo" class="brand-logo-img">
+          <div class="brand-text">
+            <span class="brand-title">NUCES</span>
+            <span class="brand-subtitle">Vista</span>
+          </div>
+        </a>
+
+        <!-- Mobile Toggler -->
+        <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list fs-2"></i>
+        </button>
+
+        <!-- Navbar Links & Theme Toggle -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="news.html">News</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="events.html">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="clubs.html">Clubs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="resources.html">Resources</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Theme Switcher -->
+          <div class="theme-switch-container">
+            <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Theme Mode" title="Toggle dark/light mode">
+              <i class="bi bi-sun-fill text-warning"></i>
+              <i class="bi bi-moon-stars-fill"></i>
+              <span class="theme-toggle-thumb"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <div class="container position-relative">
+      <!-- Decorative organic backdrop blob -->
+      <div class="organic-bg-decoration"></div>
+
+      <!-- Header -->
+      <div class="mb-4">
+        <div class="d-flex align-items-center gap-3 mb-2">
+          <div class="countdown-icon-badge" style="width: 52px; height: 52px;">
+            <i class="bi bi-calendar3" style="font-size: 1.6rem;"></i>
+          </div>
+          <h1 class="page-title mb-0">Upcoming Events</h1>
+        </div>
+        <p class="page-subtitle">
+          Explore all upcoming events and be a part of the action!
+        </p>
+      </div>
+
+      <!-- Category Filter Buttons  -->
+      <div class="d-flex flex-wrap gap-2 mb-5">
+        <button type="button" class="btn btn-pill-outline event-filter-btn active" data-filter="all">All</button>
+        <button type="button" class="btn btn-pill-outline event-filter-btn" data-filter="academic">Academic</button>
+        <button type="button" class="btn btn-pill-outline event-filter-btn" data-filter="cultural">Cultural</button>
+        <button type="button" class="btn btn-pill-outline event-filter-btn" data-filter="sports">Sports</button>
+        <button type="button" class="btn btn-pill-outline event-filter-btn" data-filter="career">Career</button>
+      </div>
+
+      <!-- Events Grid Layout  -->
+      <div class="row g-4" id="eventsContainer">
+        <!--  Cultural -->
+        <div class="col-md-6 event-item-col scroll-reveal reveal-delay-1" data-category="cultural">
+          <article class="event-card">
+            <div class="event-card-img-wrapper">
+              <img src="images/event-music.jpg" alt="Music Night 2026 Concert" class="event-card-img">
+              <span class="event-category-badge badge-cultural">Cultural</span>
+            </div>
+            <div class="event-card-body">
+              <h2 class="event-card-title">Music Night 2026</h2>
+              <ul class="event-card-meta">
+                <li><i class="bi bi-calendar3"></i> Nov 20, 2026 • 6:00 PM</li>
+                <li><i class="bi bi-geo-alt"></i> Main Auditorium</li>
+              </ul>
+              <!-- Hover effect to expand event details  -->
+              <div class="event-hover-expand">
+                <div class="event-quick-meta">
+                  <span><i class="bi bi-clock-history text-warning"></i> Duration: 3.5 Hrs</span>
+                  <span><i class="bi bi-ticket-perforated text-success"></i> Free Entry with ID</span>
+                </div>
+              </div>
+              <div class="event-card-footer">
+                <button type="button" class="btn-card-action" data-event-id="music-night">
+                  View Details <i class="bi bi-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Academic -->
+        <div class="col-md-6 event-item-col scroll-reveal reveal-delay-2" data-category="academic">
+          <article class="event-card">
+            <div class="event-card-img-wrapper">
+              <img src="images/event-tech.jpg" alt="Tech Summit 2026" class="event-card-img">
+              <span class="event-category-badge badge-academic">Academic</span>
+            </div>
+            <div class="event-card-body">
+              <h2 class="event-card-title">Tech Summit 2026</h2>
+              <ul class="event-card-meta">
+                <li><i class="bi bi-calendar3"></i> Nov 22, 2026 • 10:00 AM</li>
+                <li><i class="bi bi-geo-alt"></i> CS Block</li>
+              </ul>
+              <!-- Hover effect to expand event details -->
+              <div class="event-hover-expand">
+                <div class="event-quick-meta">
+                  <span><i class="bi bi-laptop text-info"></i> Workshop &amp; Talks</span>
+                  <span><i class="bi bi-award text-warning"></i> Cert of Participation</span>
+                </div>
+              </div>
+              <div class="event-card-footer">
+                <button type="button" class="btn-card-action" data-event-id="tech-summit">
+                  View Details <i class="bi bi-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Sports -->
+        <div class="col-md-6 event-item-col scroll-reveal reveal-delay-3" data-category="sports">
+          <article class="event-card">
+            <div class="event-card-img-wrapper">
+              <img src="images/event-sports.jpg" alt="Sports Gala Tournament" class="event-card-img">
+              <span class="event-category-badge badge-sports">Sports</span>
+            </div>
+            <div class="event-card-body">
+              <h2 class="event-card-title">Sports Gala</h2>
+              <ul class="event-card-meta">
+                <li><i class="bi bi-calendar3"></i> Nov 25, 2026 • 5:00 PM</li>
+                <li><i class="bi bi-geo-alt"></i> Sports Complex</li>
+              </ul>
+              <!-- Hover effect to expand event details -->
+              <div class="event-hover-expand">
+                <div class="event-quick-meta">
+                  <span><i class="bi bi-trophy text-warning"></i> 6 Championship Finals</span>
+                  <span><i class="bi bi-people text-success"></i> Open to All Batches</span>
+                </div>
+              </div>
+              <div class="event-card-footer">
+                <button type="button" class="btn-card-action" data-event-id="sports-gala">
+                  View Details <i class="bi bi-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Career -->
+        <div class="col-md-6 event-item-col scroll-reveal reveal-delay-4" data-category="career">
+          <article class="event-card">
+            <div class="event-card-img-wrapper">
+              <img src="images/event-career.jpg" alt="Campus Career Fair" class="event-card-img">
+              <span class="event-category-badge badge-career">Career</span>
+            </div>
+            <div class="event-card-body">
+              <h2 class="event-card-title">Career Fair</h2>
+              <ul class="event-card-meta">
+                <li><i class="bi bi-calendar3"></i> Nov 28, 2026 • 9:00 AM</li>
+                <li><i class="bi bi-geo-alt"></i> Main Hall</li>
+              </ul>
+              <!-- Hover effect to expand event details -->
+              <div class="event-hover-expand">
+                <div class="event-quick-meta">
+                  <span><i class="bi bi-briefcase text-primary"></i> 40+ Top Companies</span>
+                  <span><i class="bi bi-file-earmark-person text-success"></i> On-spot CV Review</span>
+                </div>
+              </div>
+              <div class="event-card-footer">
+                <button type="button" class="btn-card-action" data-event-id="career-fair">
+                  View Details <i class="bi bi-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- BT Modal: Event Full Details -->
+  <div class="modal fade" id="eventDetailModal" tabindex="-1" aria-labelledby="modalEventTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content" style="background-color: var(--bg-card); color: var(--text-primary); border-radius: var(--radius-xl); border: 1px solid var(--border-light);">
+        <div class="modal-header border-0 pb-0">
+          <span id="modalEventBadge" class="badge"></span>
+          <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4 pt-2">
+          <div class="row g-4">
+            <div class="col-md-5">
+              <img id="modalEventImg" src="images/event-music.jpg" alt="Event Banner" class="img-fluid rounded-4 shadow-sm w-100 object-fit-cover" style="height: 220px;">
+            </div>
+            <div class="col-md-7">
+              <h3 id="modalEventTitle" class="h4 fw-bold mb-2"></h3>
+              <p class="text-secondary small mb-3">
+                <i class="bi bi-people-fill me-1 text-warning"></i> Organized by: <strong id="modalEventOrganizer"></strong>
+              </p>
+              <ul class="list-unstyled small mb-3">
+                <li class="mb-1"><i class="bi bi-calendar3 me-2 text-warning"></i> <strong id="modalEventDate"></strong></li>
+                <li><i class="bi bi-geo-alt-fill me-2 text-warning"></i> <strong id="modalEventVenue"></strong></li>
+              </ul>
+              <p id="modalEventDesc" class="small mb-3 text-secondary"></p>
+            </div>
+          </div>
+
+          <div class="mt-3 p-3 rounded-3" style="background-color: var(--bg-surface-alt);">
+            <h4 class="h6 fw-bold mb-1"><i class="bi bi-shield-check me-1 text-success"></i> Guidelines & Requirements:</h4>
+            <p id="modalEventRules" class="small text-secondary mb-0"></p>
+          </div>
+        </div>
+        <div class="modal-footer border-0 pt-0">
+          <button type="button" class="btn btn-outline-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+          <a href="contact.html" class="btn-pill-pine">Register for Event <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- General Footer -->
+  <footer class="custom-footer">
+    <div class="container">
+      <div class="row g-4 justify-content-between">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="images/logo.jpg" alt="NUCES Vista Logo" class="brand-logo-img">
+            <h4 class="footer-brand-title mb-0">NUCES Vista</h4>
+          </div>
+          <p class="footer-brand-desc">
+            Your university portal for campus life, student societies, news announcements, and academic events at FAST-NUCES.
+          </p>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <h5 class="footer-heading">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="news.html">Department News</a></li>
+            <li><a href="events.html">Upcoming Events</a></li>
+            <li><a href="clubs.html">Clubs & Societies</a></li>
+            <li><a href="resources.html">Resource Center</a></li>
+            <li><a href="contact.html">Contact & Proposal</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <h5 class="footer-heading">Event Department</h5>
+          <ul class="footer-links">
+            <li><i class="bi bi-building me-2 text-warning"></i> FAST-NUCES Islamabad</li>
+            <li><i class="bi bi-envelope me-2 text-warning"></i> info@nuces.edu.pk</li>
+            <li><i class="bi bi-telephone me-2 text-warning"></i> +92 330 4233094</li>
+            <li><i class="bi bi-clock me-2 text-warning"></i> Mon - Fri: 8:30 AM - 5:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 NUCES Vista. FAST National University of Computer & Emerging Sciences.
+        </div>
+        <div>
+          CL-1000 IICT Project • Fall 2026
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
