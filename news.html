@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department News - NUCES Vista</title>
+<link rel="icon" type="image/jpg" href="images/logo.jpg">
+  <meta name="description" content="Stay up to date with the latest news, announcements, and event highlights from the NUCES Event Department.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+ 
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Nav Bar -->
+  <header>
+    <nav class="navbar navbar-expand-lg custom-navbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logo.jpg" alt="NUCES Vista Logo" class="brand-logo-img">
+          <div class="brand-text">
+            <span class="brand-title">NUCES</span>
+            <span class="brand-subtitle">Vista</span>
+          </div>
+        </a>
+
+        <!-- Mobile Toggler -->
+        <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list fs-2"></i>
+        </button>
+
+        <!-- Navbar Links & Theme Toggle -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="news.html">News</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="events.html">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="clubs.html">Clubs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="resources.html">Resources</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Theme Switcher -->
+          <div class="theme-switch-container">
+            <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Theme Mode" title="Toggle dark/light mode">
+              <i class="bi bi-sun-fill text-warning"></i>
+              <i class="bi bi-moon-stars-fill"></i>
+              <span class="theme-toggle-thumb"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <div class="container position-relative">
+      <!-- Decorative organic backdrop blob -->
+      <div class="organic-bg-decoration"></div>
+
+      <!-- Header -->
+      <div class="row align-items-center mb-4">
+        <div class="col-md-8">
+          <span class="header-accent-tag">- Department</span>
+          <h1 class="page-title">News</h1>
+          <p class="page-subtitle">
+            Stay up to date with the latest announcements from our event department.
+          </p>
+        </div>
+        <div class="col-md-4 text-md-end d-none d-md-block">
+          <div class="news-megaphone-badge d-inline-flex align-items-center justify-content-center p-4 rounded-circle wiggle-on-hover" style="background: rgba(78, 118, 104, 0.15); width: 110px; height: 110px; cursor: pointer;" title="Latest Department Bulletins">
+            <i class="bi bi-megaphone-fill" style="font-size: 3.5rem; color: var(--color-pine);"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Auto-sliding Image Carousel -->
+      <section class="news-carousel-container scroll-reveal">
+        <div id="newsCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4500">
+          <!-- Indicators -->
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+
+          <!-- Carousel Slides -->
+          <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active news-carousel-item">
+              <img src="images/news-carousel-1.jpg" class="d-block w-100 news-carousel-img" alt="NUCES Fest Celebration">
+              <div class="news-carousel-overlay">
+                <h2 class="news-carousel-title">NUCES Fest 2026 – A Celebration of Talent!</h2>
+                <p class="news-carousel-desc">Get ready for the biggest event of the year! Featuring musical performances, art contests, and comedy shows.</p>
+                <div>
+                  <a href="#newsAccordion" class="btn-pill-tan">
+                    Read More <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item news-carousel-item">
+              <img src="images/news-carousel-2.jpg" class="d-block w-100 news-carousel-img" alt="Tech Conference">
+              <div class="news-carousel-overlay">
+                <h2 class="news-carousel-title">Annual Tech Innovation Summit Announced</h2>
+                <p class="news-carousel-desc">Industry leaders from tech giants will be mentoring students and evaluating groundbreaking capstone projects.</p>
+                <div>
+                  <a href="#newsAccordion" class="btn-pill-tan">
+                    Read More <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item news-carousel-item">
+              <img src="images/news-carousel-3.jpg" class="d-block w-100 news-carousel-img" alt="Inter-Campus Championship">
+              <div class="news-carousel-overlay">
+                <h2 class="news-carousel-title">Inter-Campus Sports Championship Kickoff</h2>
+                <p class="news-carousel-desc">Cheer for your team as our athletes compete in football, badminton, and cricket across five campus divisions.</p>
+                <div>
+                  <a href="#newsAccordion" class="btn-pill-tan">
+                    Read More <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#newsCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon p-3 rounded-circle bg-dark bg-opacity-50" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#newsCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon p-3 rounded-circle bg-dark bg-opacity-50" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- BT Accordion Section -->
+      <section class="mt-5 scroll-reveal">
+        <h2 class="h4 fw-bold mb-4">Official Announcements</h2>
+
+        <div class="accordion custom-accordion" id="newsAccordion">
+          <!-- Accordion Item 1 -->
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="headingOne">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                <i class="bi bi-people-fill text-muted me-3"></i> New Student Societies Announced
+              </button>
+            </h3>
+            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#newsAccordion">
+              <div class="accordion-body">
+                <p>
+                  The Event Department and Directorate of Student Affairs are proud to announce the formal charter of two new student organizations for the Fall 2026 semester:
+                </p>
+                <ul class="mb-3">
+                  <li><strong>AI & Data Science Guild:</strong> Dedicated to practical machine learning projects, open source contributions, and industry Kaggle competitions.</li>
+                  <li><strong>Green Campus Initiative:</strong> Leading sustainability, tree plantation drives, and campus-wide eco-friendly recycling campaigns.</li>
+                </ul>
+                <p class="mb-0 text-muted">
+                  Orientation drives and recruitment desks will be available in the Student Center from November 18th to 21st.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 2 -->
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                <i class="bi bi-calendar-event text-muted me-3"></i> Upcoming Event: Cultural Week
+              </button>
+            </h3>
+            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#newsAccordion">
+              <div class="accordion-body">
+                <p>
+                  Get ready for the most awaited festival of the semester! <strong>Cultural Week 2026</strong> will take place from December 1st through December 5th.
+                </p>
+                <p>
+                  The festival will include traditional folk performances, regional cuisine pavilions, an open-mic storytelling session, and inter-batch drama battles. Society booth registrations and talent audition forms can now be submitted online through the Resource Center.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 3 -->
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                <i class="bi bi-geo-alt-fill text-muted me-3"></i> Event Venue Upgrades
+              </button>
+            </h3>
+            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#newsAccordion">
+              <div class="accordion-body">
+                <p>
+                  To support upcoming conferences, tech exhibitions, and musical galas, the administration has concluded comprehensive technical upgrades across campus facilities:
+                </p>
+                <ul class="mb-0">
+                  <li><strong>Main Auditorium:</strong> Equipped with dual 4K laser projectors, modern acoustic baffling, and upgraded digital stage audio mixing.</li>
+                  <li><strong>Sports Complex:</strong> Re-surfaced wooden courts for indoor badminton and enhanced floodlights for late evening matches.</li>
+                  <li><strong>Campus Wi-Fi:</strong> High-density access points installed to guarantee reliable connectivity for 1500+ attendees during hackathons.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- General Footer -->
+  <footer class="custom-footer">
+    <div class="container">
+      <div class="row g-4 justify-content-between">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="images/logo.jpg" alt="NUCES Vista Logo" class="brand-logo-img">
+            <h4 class="footer-brand-title mb-0">NUCES Vista</h4>
+          </div>
+          <p class="footer-brand-desc">
+            Your university portal for campus life, student societies, news announcements, and academic events at FAST-NUCES.
+          </p>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <h5 class="footer-heading">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="news.html">Department News</a></li>
+            <li><a href="events.html">Upcoming Events</a></li>
+            <li><a href="clubs.html">Clubs & Societies</a></li>
+            <li><a href="resources.html">Resource Center</a></li>
+            <li><a href="contact.html">Contact & Proposal</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <h5 class="footer-heading">Event Department</h5>
+          <ul class="footer-links">
+            <li><i class="bi bi-building me-2 text-warning"></i> FAST-NUCES Islamabad</li>
+            <li><i class="bi bi-envelope me-2 text-warning"></i> info@nuces.edu.pk</li>
+            <li><i class="bi bi-telephone me-2 text-warning"></i> +92 330 4233094</li>
+            <li><i class="bi bi-clock me-2 text-warning"></i> Mon - Fri: 8:30 AM - 5:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 NUCES Vista. FAST National University of Computer & Emerging Sciences.
+        </div>
+        <div>
+          CL-1000 IICT Project • Fall 2026
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
