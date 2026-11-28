@@ -121,4 +121,4 @@ NUCES-VISTA/
 
 ---
 
-<p align="center">© 2026 NUCES Vista. FAST National University of Computer & Emerging Sciences.</p>
+<p align="center">© 2026 NUCES Vista. University of Computer & Emerging Sciences.</p>
